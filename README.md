@@ -46,27 +46,30 @@ A **Random Forest** classifier was trained on the 15 flow features, achieving **
 | **Normal** | 1.00 | 1.00 | 1.00 | 400 |
 | **Port Scan** | 1.00 | 1.00 | 1.00 | 400 |
 
-How to Install & Run
-1. Prerequisites:
-Ensure you have Python 3.8+ installed on your system.
+## How to Install & Run
 
-2. Clone the Repository:
+### 1. Prerequisites
+Ensure you have **Python 3.8+** installed on your system.
 
+### 2. Clone the Repository
+bash 
 ``git clone [https://github.com/adhicyber59-pixel/Adverssarial-.git](https://github.com/adhicyber59-pixel/Adverssarial-.git)
 cd Adverssarial-``
 
-3. Install Dependencies:
-``Bash
+### 3. Install Dependencies
+bash
 pip install numpy pandas scikit-learn matplotlib seaborn jupyter``
 
-4. Run the Notebook:
-Start Jupyter Notebook and open ``notebookf1ca03cf45.ipynb``:
+### 4. Run the Notebook
+Start Jupyter Notebook and open `notebookf1ca03cf45.ipynb`:
+bash
 ``jupyter notebook notebookf1ca03cf45.ipynb``
-(Alternatively, you can upload notebookf1ca03cf45.ipynb directly to Google Colab or Kaggle to run it in the cloud.)
+*(Alternatively, you can upload `notebookf1ca03cf45.ipynb` directly to Google Colab or Kaggle to run it in the cloud.)*
 
-Documentation
-For detailed explanations of the experimental setup, adversarial threat modeling, and visual analysis, see 
-``Network_Traffic_Attack_Detection_Report.docx.``
+## Documentation
 
-Author
-⚪https://github.com/adhicyber59-pixel
+For detailed explanations of the experimental setup, adversarial threat modeling, and visual analysis, see [`Network_Traffic_Attack_Detection_Report.docx`](./Network_Traffic_Attack_Detection_Report.docx).
+
+## Author
+
+* **[@adhicyber59-pixel](https://github.com/adhicyber59-pixel)**
