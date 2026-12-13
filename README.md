@@ -34,14 +34,18 @@ Engineered Flow Features (15)
 ⚪   Timing Metrics: **duration_s, mean_interarrival_s, active_time_s, idle_time_s**
 ⚪   Protocol & Connection Behavior:**syn_count, destination_port_count, unique_destination_count, failed_auth_count**
 
-Model Performance
-``Traffic Class     Precision  Recall  F1-Score  Support
-Brute Force        1.00      1.00       1.00    400
-Data Exfiltration  1.00      1.00       1.00    400
-DoS                1.00      1.00       1.00    400
-Normal             1.00      1.00       1.00    400
-Port Scan          1.00      1.00       1.00    400
-``
+## Model Performance
+
+A **Random Forest** classifier was trained on the 15 flow features, achieving **100.00% baseline accuracy** across all 2,000 test samples (400 per class):
+
+| Traffic Class | Precision | Recall | F1-Score | Support |
+| :--- | :---: | :---: | :---: | :---: |
+| **Brute Force** | 1.00 | 1.00 | 1.00 | 400 |
+| **Data Exfiltration** | 1.00 | 1.00 | 1.00 | 400 |
+| **DoS** | 1.00 | 1.00 | 1.00 | 400 |
+| **Normal** | 1.00 | 1.00 | 1.00 | 400 |
+| **Port Scan** | 1.00 | 1.00 | 1.00 | 400 |
+
 How to Install & Run
 1. Prerequisites:
 Ensure you have Python 3.8+ installed on your system.
