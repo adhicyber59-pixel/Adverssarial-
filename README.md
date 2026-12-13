@@ -49,18 +49,18 @@ A **Random Forest** classifier was trained on the 15 flow features, achieving **
 Ensure you have **Python 3.8+** installed on your system.
 
 ### 2. Clone the Repository
-```bash
+bash
 git clone https://github.com/adhicyber59-pixel/Adverssarial-.git
-cd Adverssarial-```
+cd Adverssarial-
 
 ### 3. Install Dependencies
-```bash
-pip install numpy pandas scikit-learn matplotlib seaborn jupyter```
+bash
+pip install numpy pandas scikit-learn matplotlib seaborn jupyter
 
 ### 4. Run the Notebook
 Start Jupyter Notebook and open `notebookf1ca03cf45.ipynb`:
 bash
-``jupyter notebook notebookf1ca03cf45.ipynb``
+jupyter notebook notebookf1ca03cf45.ipynb
 *(Alternatively, you can upload `notebookf1ca03cf45.ipynb` directly to Google Colab or Kaggle to run it in the cloud.)*
 
 ## Documentation
