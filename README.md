@@ -51,12 +51,11 @@ Ensure you have **Python 3.8+** installed on your system.
 ### 2. Clone the Repository
 ```bash
 git clone https://github.com/adhicyber59-pixel/Adverssarial-.git
-cd Adverssarial-
-
+cd Adverssarial-```
 
 ### 3. Install Dependencies
-bash
-pip install numpy pandas scikit-learn matplotlib seaborn jupyter``
+```bash
+pip install numpy pandas scikit-learn matplotlib seaborn jupyter```
 
 ### 4. Run the Notebook
 Start Jupyter Notebook and open `notebookf1ca03cf45.ipynb`:
